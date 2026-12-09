@@ -1,17 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-labelledby="title description">
-  <title id="title">SousaJV — behind the interface</title>
-  <desc id="description">A compact dark violet banner for a programming student focused on Python, APIs, SQL, and learning Java.</desc>
-  <rect x="1" y="1" width="1198" height="198" rx="20" fill="#0D1019" stroke="#292C40" stroke-width="2" />
-  <rect x="40" y="40" width="4" height="13" rx="2" fill="#A78BFA" />
-  <text x="55" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="3" fill="#AFB5CA">SOUSAJV / DEV PROFILE</text>
-  <text x="40" y="112" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="45" font-weight="700" letter-spacing="-1.7" fill="#F2F1F8">Behind the <tspan fill="#B69AFA">interface.</tspan></text>
-  <text x="42" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#ADB5CC">PYTHON / APIs / SQL <tspan fill="#626C85">/</tspan> LEARNING JAVA</text>
-  <rect x="795" y="64" width="94" height="58" rx="10" fill="#211C34" stroke="#6B5295" />
-  <rect x="925" y="64" width="94" height="58" rx="10" fill="#192031" stroke="#455878" />
-  <rect x="1055" y="64" width="104" height="58" rx="10" fill="#192031" stroke="#455878" />
-  <path d="M890 93H917M910 87L917 93L910 99M1020 93H1047M1040 87L1047 93L1040 99" stroke="#8B7DB1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-  <text x="827" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#E0D3FF">API</text>
-  <text x="949" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#C6D4EB">LOGIC</text>
-  <text x="1088" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#C6D4EB">DATA</text>
-  <text x="798" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#909AB2">learn. build. understand. improve.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">SousaJV / Behind the interface</title>
+  <desc id="desc">A dark violet developer identity with an orbiting code symbol and a looping terminal introduction. Python, APIs, SQL; learning Java and OOP.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse"><stop stop-color="#111022"/><stop offset=".55" stop-color="#0A0D16"/><stop offset="1" stop-color="#17102C"/></linearGradient>
+    <linearGradient id="ink" x1="50" y1="120" x2="540" y2="210" gradientUnits="userSpaceOnUse"><stop stop-color="#F3EFFF"/><stop offset=".55" stop-color="#C4A5FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#8B5CF6" stop-opacity=".19"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#A78BFA" stroke-opacity=".055"/></pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="1198" height="378" rx="24"/></clipPath>
+    <clipPath id="line1"><rect class="reveal first" x="0" y="-17" width="315" height="24"/></clipPath>
+    <clipPath id="line2"><rect class="reveal second" x="0" y="-17" width="315" height="24"/></clipPath>
+    <clipPath id="line3"><rect class="reveal third" x="0" y="-17" width="315" height="24"/></clipPath>
+  </defs>
+  <style>
+    text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+    .orbit{transform-origin:1080px 87px;animation:rotate 24s linear infinite}
+    .pulse{animation:pulse 3s ease-in-out infinite}
+    .cursor{animation:blink 1.1s steps(1,end) infinite}
+    .reveal{transform-box:fill-box;transform-origin:left center;animation-duration:14s;animation-timing-function:steps(28,end);animation-iteration-count:infinite}
+    .first{animation-name:type1}.second{animation-name:type2}.third{animation-name:type3}
+    .trace{stroke-dasharray:70 1200;animation:trace 12s linear infinite}
+    @keyframes rotate{to{transform:rotate(360deg)}}
+    @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    @keyframes blink{50%{opacity:0}}
+    @keyframes type1{0%,5%{transform:scaleX(0)}22%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+    @keyframes type2{0%,28%{transform:scaleX(0)}47%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+    @keyframes type3{0%,54%{transform:scaleX(0)}76%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+    @keyframes trace{to{stroke-dashoffset:-1270}}
+    @media(prefers-reduced-motion:reduce){.orbit,.pulse,.cursor,.reveal,.trace{animation:none}.reveal{transform:scaleX(1)}}
+  </style>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="380" fill="url(#bg)"/>
+    <rect width="1200" height="380" fill="url(#grid)"/>
+    <ellipse cx="900" cy="180" rx="390" ry="300" fill="url(#halo)"/>
+    <path d="M540 0V58L604 122V258L674 328H1200" stroke="#8B5CF6" stroke-opacity=".15"/>
+    <path class="trace" d="M540 0V58L604 122V258L674 328H1200" stroke="#A78BFA" stroke-width="2"/>
+    <text x="52" y="51" font-size="11" fill="#B9AECF" letter-spacing="3">SOUSAJV / DEVELOPER PROFILE</text>
+    <circle class="pulse" cx="53" cy="96" r="3" fill="#8CE8D1"/>
+    <text x="66" y="100" font-size="10" fill="#8CE8D1" letter-spacing="2">LEARNING IN PROGRESS</text>
+    <text x="46" y="183" font-size="83" font-weight="800" letter-spacing="-6" fill="url(#ink)">SOUSAJV<tspan fill="#8B5CF6">.</tspan></text>
+    <text x="52" y="228" font-size="23" fill="#F1EEFA" letter-spacing="-.6">Behind the interface.</text>
+    <text x="52" y="260" font-size="13" fill="#9E98B3">Ideas into logic. Logic into something real.</text>
+    <rect x="52" y="298" width="83" height="27" rx="6" fill="#A78BFA" fill-opacity=".12" stroke="#A78BFA" stroke-opacity=".3"/>
+    <text x="68" y="316" font-size="11" fill="#D6C4FF">PYTHON</text>
+    <rect x="145" y="298" width="65" height="27" rx="6" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".2"/>
+    <text x="163" y="316" font-size="11" fill="#C5BED8">APIs</text>
+    <rect x="220" y="298" width="58" height="27" rx="6" fill="#A78BFA" fill-opacity=".08" stroke="#A78BFA" stroke-opacity=".2"/>
+    <text x="238" y="316" font-size="11" fill="#C5BED8">SQL</text>
+    <text x="295" y="316" font-size="11" fill="#8D85A4">+ learning Java</text>
+    <circle cx="1080" cy="87" r="44" stroke="#9D7AEA" stroke-opacity=".15"/>
+    <ellipse cx="1080" cy="87" rx="60" ry="19" transform="rotate(-35 1080 87)" stroke="#9D7AEA" stroke-opacity=".3"/>
+    <g class="orbit"><circle cx="1080" cy="43" r="4" fill="#BDA0FF"/><circle cx="1080" cy="131" r="2" fill="#8CE8D1"/></g>
+    <text x="1057" y="94" font-size="22" fill="#C8B2FF">&lt;/&gt;</text>
+    <rect x="661" y="137" width="487" height="190" rx="12" fill="#090C14" stroke="#393047"/>
+    <path d="M662 175H1147" stroke="#292336"/>
+    <circle cx="682" cy="157" r="4" fill="#A78BFA"/><circle cx="697" cy="157" r="4" fill="#65577F"/><circle cx="712" cy="157" r="4" fill="#3C354D"/>
+    <text x="736" y="161" font-size="10" fill="#8C829F">sousajv ~ / introduction</text>
+    <text x="683" y="206" font-size="13" fill="#BDA0FF">❯</text>
+    <g transform="translate(705 206)"><text clip-path="url(#line1)" font-size="13" fill="#E4DDF2">focus: [Python, APIs, SQL]</text></g>
+    <text x="683" y="240" font-size="13" fill="#BDA0FF">❯</text>
+    <g transform="translate(705 240)"><text clip-path="url(#line2)" font-size="13" fill="#E4DDF2">learning: Java + OOP</text></g>
+    <text x="683" y="274" font-size="13" fill="#BDA0FF">❯</text>
+    <g transform="translate(705 274)"><text clip-path="url(#line3)" font-size="13" fill="#8CE8D1">next: build. understand. improve.</text></g>
+    <text x="683" y="306" font-size="12" fill="#8B829D">$</text><rect class="cursor" x="700" y="295" width="7" height="13" fill="#BDA0FF"/>
+    <text x="52" y="358" font-size="9" fill="#655E78" letter-spacing="2">CUSTOM SVG / NO SCRIPTS / JUST A LITTLE CURIOSITY</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="378" rx="24" stroke="#3D3056"/>
 </svg>
