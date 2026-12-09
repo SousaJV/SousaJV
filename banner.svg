@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">SousaJV — behind the interface</title>
+  <desc id="description">A compact dark violet banner for a programming student focused on Python, APIs, SQL, and learning Java.</desc>
+  <rect x="1" y="1" width="1198" height="198" rx="20" fill="#0D1019" stroke="#292C40" stroke-width="2" />
+  <rect x="40" y="40" width="4" height="13" rx="2" fill="#A78BFA" />
+  <text x="55" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="3" fill="#AFB5CA">SOUSAJV / DEV PROFILE</text>
+  <text x="40" y="112" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="45" font-weight="700" letter-spacing="-1.7" fill="#F2F1F8">Behind the <tspan fill="#B69AFA">interface.</tspan></text>
+  <text x="42" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#ADB5CC">PYTHON / APIs / SQL <tspan fill="#626C85">/</tspan> LEARNING JAVA</text>
+  <rect x="795" y="64" width="94" height="58" rx="10" fill="#211C34" stroke="#6B5295" />
+  <rect x="925" y="64" width="94" height="58" rx="10" fill="#192031" stroke="#455878" />
+  <rect x="1055" y="64" width="104" height="58" rx="10" fill="#192031" stroke="#455878" />
+  <path d="M890 93H917M910 87L917 93L910 99M1020 93H1047M1040 87L1047 93L1040 99" stroke="#8B7DB1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <text x="827" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#E0D3FF">API</text>
+  <text x="949" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#C6D4EB">LOGIC</text>
+  <text x="1088" y="99" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#C6D4EB">DATA</text>
+  <text x="798" y="153" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#909AB2">learn. build. understand. improve.</text>
+</svg>
